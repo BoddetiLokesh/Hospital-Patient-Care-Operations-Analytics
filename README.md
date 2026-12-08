@@ -3,7 +3,9 @@
 A SQL project built with **MySQL** to explore hospital operational data and turn raw records into insights about appointments, treatment outcomes, waiting times, doctor workload and room utilization.
 
 **Author:** Lokesh Boddeti | Aspiring Data Scientist
+
 **LinkedIn:** [linkedin.com/in/lokeshboddeti](https://www.linkedin.com/in/lokeshboddeti)
+
 **GitHub:** [github.com/BoddetiLokesh](https://github.com/BoddetiLokesh)
 
 ---
