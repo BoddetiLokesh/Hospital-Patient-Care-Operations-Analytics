@@ -92,9 +92,9 @@ ORDER BY appointment_volume DESC;
 ```
 .
 ├── README.md
-├── database/        # Table creation and data scripts
-├── queries/         # Analysis queries
-└── Hospital_Patient_Care_Operations_Analytics.pdf   # Project presentation
+├── database.sql/        # Table creation and data scripts
+├── queries.sql/         # Analysis queries
+└── Hospital_Patient_Care_Operations_Analytics.ppt   # Project presentation
 ```
 
 ## How to Run
